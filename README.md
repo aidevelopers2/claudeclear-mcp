@@ -1,5 +1,7 @@
 # ClaudeRewrite MCP connector
 
+[![claudeclear-mcp MCP server](https://glama.ai/mcp/servers/aidevelopers2/claudeclear-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aidevelopers2/claudeclear-mcp)
+
 Rewrite Claude-generated text through a different, non-watermarking model so the statistical pattern in the wording no longer matches. Built by [ClaudeRewrite](https://removeclaudewatermark.com).
 
 **One tool: `rewrite_text(text)`.** Sign in with your ClaudeRewrite account (OAuth) the first time you connect. There is no API key to copy.
